@@ -158,3 +158,8 @@ h2.blue, h3.blue { color: var(--accent); text-align: center; }
 .hero-veil { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(11,42,74,.55) 0%, rgba(11,42,74,.35) 50%, rgba(11,42,74,.65) 100%); }
 .hero-note { position: absolute !important; right: 10px; bottom: 8px; margin: 0; font-size: 11px; opacity: .8; }
 @media (prefers-reduced-motion: reduce) { .hero-video { display: none; } }
+
+/* 無料相談の残り（残り 6 名以下の時だけ line_watch.py の lp_zan が出す。数は本当の人数だけ） */
+.zan { margin: 18px 0 10px; padding: 12px 14px; border: 2px solid #d93025; border-radius: var(--radius); background: #fff4f2; color: #b3261e; text-align: center; font-size: 17px; line-height: 1.6; }
+.zan strong { font-size: 26px; }
+.zan small { display: inline-block; margin-top: 4px; font-size: 14px; color: var(--muted); }
